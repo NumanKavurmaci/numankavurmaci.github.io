@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tavernbox | Numan Kavurmaci</title>
+    <meta
+      name="description"
+      content="Tavernbox is a browser-based tabletop RPG with an AI game master and a server-side rules engine, built with TypeScript, React, and Fastify."
+    />
+    <meta name="author" content="Numan Kavurmaci" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b1210" />
+    <meta property="og:title" content="Tavernbox | Numan Kavurmaci" />
+    <meta
+      property="og:description"
+      content="Tavernbox is a browser-based tabletop RPG with an AI game master and a server-side rules engine, built with TypeScript, React, and Fastify."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Numan Kavurmaci" />
+    <meta property="og:url" content="https://numankavurmaci.github.io/tavernbox.html" />
+    <meta property="og:image" content="https://numankavurmaci.github.io/images/tavernbox/preview.jpg" />
+    <meta property="og:image:alt" content="A fight in Tavernbox on the grid map." />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tavernbox | Numan Kavurmaci" />
+    <meta
+      name="twitter:description"
+      content="Tavernbox is a browser-based tabletop RPG with an AI game master and a server-side rules engine, built with TypeScript, React, and Fastify."
+    />
+    <meta name="twitter:image" content="https://numankavurmaci.github.io/images/tavernbox/preview.jpg" />
+    <meta name="twitter:image:alt" content="A fight in Tavernbox on the grid map." />
+    <link rel="canonical" href="https://numankavurmaci.github.io/tavernbox.html" />
+    <link rel="icon" type="image/jpeg" href="zephyrs.jpg" />
+    <link rel="apple-touch-icon" href="zephyrs.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="dark.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <img
+            src="numankavurmaci.jpg"
+            alt="Profile photo of Numan Kavurmaci"
+            class="brand-photo"
+            width="64"
+            height="64"
+            decoding="async"
+          />
+          <div>
+            <span class="brand-name">Numan Kavurmaci</span>
+            <span class="brand-role">Software engineer</span>
+          </div>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link active" href="index.html">Work</a>
+          <a class="nav-link" href="about.html">Experience</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero hero-simple">
+          <p class="eyebrow">Project</p>
+          <h1>Tavernbox</h1>
+          <p class="hero-text hero-text-strong">
+            A tabletop RPG that friends play together in the browser. An AI game master tells the story; a rules engine on the server rolls the dice, runs the fights, and has the last word.
+          </p>
+          <ul class="tag-list shot-tags">
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Fastify</li>
+            <li>WebSocket</li>
+            <li>SQLite</li>
+            <li>Claude Agent SDK</li>
+          </ul>
+        </section>
+
+        <section class="section" id="screenshots">
+          <div class="section-heading-row">
+            <div>
+              <p class="eyebrow">Screenshots</p>
+              <h2>In the game.</h2>
+            </div>
+          </div>
+
+          <div class="shot-grid">
+            <figure class="shot shot-wide">
+              <a href="images/tavernbox/story.webp" target="_blank" rel="noopener">
+                <img src="images/tavernbox/story.webp" alt="The story screen: the game master describes a pier at dusk, a player writes an action, and the result of an Investigation check stands between them. The character sheet is on the right." width="1800" height="1125" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><strong>Story.</strong> Players write what they do in their own words. The game master answers and asks the engine for a roll when the outcome is uncertain.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="images/tavernbox/battle.webp" target="_blank" rel="noopener">
+                <img src="images/tavernbox/battle.webp" alt="Aiming a cone spell on the grid map; the panel below lists the save, the damage dice, and the two enemies inside the cone." width="1800" height="1125" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><strong>Aiming.</strong> Range, cover, high ground, and spell areas are worked out on a square grid before a player confirms.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="images/tavernbox/spell.webp" target="_blank" rel="noopener">
+                <img src="images/tavernbox/spell.webp" alt="The spell lands: flames cover the cone and two enemies lose 12 hit points each, with every roll written in the log." width="1800" height="1125" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><strong>Combat.</strong> The server settles each move and the screen plays it back, with every roll in the log.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="images/tavernbox/dice.webp" target="_blank" rel="noopener">
+                <img src="images/tavernbox/dice.webp" alt="A purple twenty-sided die waits to be pressed for an Investigation check, with the bonuses listed under it." width="1800" height="1125" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><strong>Dice.</strong> Players roll their own 3D dice and see where each bonus comes from.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="images/tavernbox/characters.webp" target="_blank" rel="noopener">
+                <img src="images/tavernbox/characters.webp" alt="Ready-made characters to choose from, each with a class, a short story, and how it plays." width="1800" height="1125" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><strong>Characters.</strong> Twelve classes, levels 1 to 20, made step by step or picked ready to play.</figcaption>
+            </figure>
+            <figure class="shot shot-wide">
+              <a href="images/tavernbox/scenarios.webp" target="_blank" rel="noopener">
+                <img src="images/tavernbox/scenarios.webp" alt="The scenario library with filters such as Mystery, Horror, and Family-friendly." width="1800" height="1125" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><strong>Scenarios.</strong> 31 original adventures, from a two-hour mystery to an open-world campaign.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-heading-row">
+            <div>
+              <p class="eyebrow">How it works</p>
+              <h2>The AI narrates. The engine decides.</h2>
+            </div>
+          </div>
+          <div class="project-grid-featured">
+            <article class="project-card">
+              <h3>Tools, not free rein</h3>
+              <p class="project-summary">The model can't edit the game state. It calls tools such as "ask for a check" or "start this encounter", and the engine validates, rolls, and reports back.</p>
+            </article>
+            <article class="project-card">
+              <h3>Any game master</h3>
+              <p class="project-summary">Claude by default, with adapters for ChatGPT, Gemini, Grok, and a local model. A player can also take the seat and use the same tools.</p>
+            </article>
+            <article class="project-card">
+              <h3>Hosted at home</h3>
+              <p class="project-summary">One person runs the server from a small Windows launcher. Friends open an invite link and install nothing.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <p class="project-note shot-credits">
+            In development; the source is private. Screenshots come from a demo table with sample players, and the narration in them was written for the demo. Icons by the artists of
+            <a class="text-link" href="https://game-icons.net" target="_blank" rel="noopener">game-icons.net</a>
+            (<a class="text-link" href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>);
+            scene paintings are in the public domain. Includes material from the
+            <a class="text-link" href="https://www.dndbeyond.com/srd" target="_blank" rel="noopener">System Reference Document 5.2.1</a>
+            by Wizards of the Coast LLC
+            (<a class="text-link" href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank" rel="noopener">CC BY 4.0</a>).
+            Tavernbox is unofficial and not endorsed by Wizards of the Coast.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Numan Kavurmaci</p>
+        <div class="footer-links">
+          <div class="social-links" aria-label="Social links">
+            <a class="social-link" href="https://github.com/NumanKavurmaci" target="_blank" rel="noopener" aria-label="Open Numan Kavurmaci GitHub profile">GitHub</a>
+            <a class="social-link" href="https://www.linkedin.com/in/numan-kavurmac%C4%B1-227a35247/" target="_blank" rel="noopener" aria-label="Open Numan Kavurmaci LinkedIn profile">LinkedIn</a>
+          </div>
+          <a class="text-link" href="Numan-Kavurmaci-CV-2026.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
